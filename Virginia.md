@@ -1,6 +1,6 @@
 ## First Tasks
 
-_What do we need to do first to get this state started?_
+Virginia is in good shape as of 2019, see https://openprecincts.org/va
 
 ## Significance
 
