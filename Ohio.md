@@ -12,7 +12,7 @@ _Raw files have already been collected by MGGG"s VRDI summer program in 2018. No
 
 ## Existing data?  Partners? 
 
-_MGGG has compiled this <[shapefile](https://github.com/mggg/ohio-precincts)>_
+_MGGG has compiled this [shapefile](https://github.com/mggg/ohio-precincts)_
 
 ## Voter Roll
 
