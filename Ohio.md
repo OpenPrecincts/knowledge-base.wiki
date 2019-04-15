@@ -12,9 +12,9 @@ _Raw files have already been collected by MGGG"s VRDI summer program in 2018. No
 
 ## Existing data?  Partners? 
 
-_MGGG has compiled this shapefile <https://github.com/mggg/ohio-precincts>_
+_MGGG has compiled this <[shapefile](https://github.com/mggg/ohio-precincts)>_
 
 ## Voter Roll
 
-_Voter rolls can be downloaded for free by anyone at this link <https://www6.sos.state.oh.us/ords/f?p=111:1>_
+_Voter rolls can be downloaded for free by anyone at this link <[link](https://www6.sos.state.oh.us/ords/f?p=111:1)>_
 
