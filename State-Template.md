@@ -1,4 +1,4 @@
-**instructions: click "Edit Page" then copy the text and then hit the green "New Page" button and paste this template in a new page.  Name the new page the full name of your state (e.g. North Carolina) and edit this text from there**
+**instructions: click "Edit" in the upper right corner then copy the text and then hit the green "New Page" button and paste this template in a new page.  Name the new page the full name of your state (e.g. North Carolina) and edit this text from there**
 
 ## First Tasks
 
