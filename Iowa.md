@@ -9,7 +9,7 @@ Low risk, under current analysis and due to existing, unique redistricting proce
 
 ## Who do we need to contact?
 
-* shapefiles available via https://geodata.iowa.gov and/or https://data.iowa.gov
+shapefiles available via https://geodata.iowa.gov and/or https://data.iowa.gov
 
 ## Existing data?  Partners? 
 
