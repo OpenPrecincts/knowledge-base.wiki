@@ -1,10 +1,10 @@
 ## First Tasks
 
-_Merge election results onto 2018 shapefile and then add historical election results as well_
+Merge election results onto 2018 shapefile and then add historical election results as well
 
 ## Significance
 
-_Just passed redistricting commission_
+Just passed redistricting commission
 
 ## Who do we need to contact?
 
@@ -12,7 +12,7 @@ _Is there a statewide office that should have the data?  Are we more likely to h
 
 ## Existing data?  Partners? 
 
-_The SOS produces shapefiles every even year and election results every year. FEST has prepared this shapefile for the 2016 election_
+The SOS produces [shapefiles](http://gis-michigan.opendata.arcgis.com/datasets/2018-voting-precincts) every even year and [election results](https://miboecfr.nictusa.com/cgi-bin/cfr/precinct_srch.cgi) every year. FEST has prepared [this shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/H2QBGH&version=3.0) for the 2016 election
 
 ## Voter Roll
 
