@@ -1,6 +1,6 @@
 ## First Tasks
 
-_Contact Hawaii and Oahu counties to find out how to update shapefile to include new precincts_
+Contact Hawaii and Oahu counties to find out how to update shapefile to include new precincts
 
 ## Significance
 
@@ -12,7 +12,7 @@ _Is there a statewide office that should have the data?  Are we more likely to h
 
 ## Existing data?  Partners? 
 
-_Has someone else collected shapefiles for historical data?  Provide links to shapefiles/election results?_
+State produces [2018 shapefile](http://geoportal.hawaii.gov/datasets/election-precincts-?geometry=-208.238%2C16.93%2C-124.61%2C30.939) and [precinct level election results](https://elections.hawaii.gov/election-results/) that don't match up perfectly. 
 
 ## Voter Roll
 
