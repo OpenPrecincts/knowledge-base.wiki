@@ -12,7 +12,7 @@ _Is there a statewide office that should have the data?  Are we more likely to h
 
 ## Existing data?  Partners? 
 
-The state provides [precinct maps](http://www.elections.alaska.gov/Core/districtmaps.php) and [election data](http://www.elections.alaska.gov/results/18GENR/)/
+The state provides [precinct maps](http://www.elections.alaska.gov/Core/districtmaps.php) and [election data](http://www.elections.alaska.gov/results/18GENR/)<br />
 MGGG has prepared [this shapefile](https://github.com/mggg-states/AK-shapefiles) and FEST has prepared [this one](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/RLJLJJ&version=3.0). Vote totals do not match between the two.
 
 ## Voter Roll
