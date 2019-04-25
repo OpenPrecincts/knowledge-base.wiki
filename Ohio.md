@@ -1,20 +1,20 @@
 ## First Tasks
 
-_Verify VRDI shapefile using voter roll_
+Verify VRDI shapefile using voter roll and update to 2018 elections
 
 ## Significance
 
-_Gerrymandered state_
+Gerrymandered state
 
 ## Who do we need to contact?
 
-_Raw files have already been collected by MGGG"s VRDI summer program in 2018. No further contacts need to be made._
+Raw files have already been collected by MGGG"s VRDI summer program in 2018. No further contacts need to be made
 
 ## Existing data?  Partners? 
 
-_MGGG has compiled this [shapefile](https://github.com/mggg/ohio-precincts)_
+MGGG has compiled this [shapefile](https://github.com/mggg/ohio-precincts)
 
 ## Voter Roll
 
-_Voter rolls can be downloaded for free by anyone at this [link](https://www6.sos.state.oh.us/ords/f?p=111:1)_
+Voter rolls can be downloaded for free by anyone at this [link](https://www6.sos.state.oh.us/ords/f?p=111:1)
 
