@@ -1,7 +1,7 @@
 
 ## First Tasks
 
-_Upload 2018 shapefile and match historical elections_
+Upload 2018 shapefile and match historical elections
 
 ## Significance
 
@@ -9,7 +9,7 @@ _What do we know about the impacts of gerrymandering in this state, is it a high
 
 ## Who do we need to contact?
 
-_Data can be found on [DC OpenData site](http://opendata.dc.gov/datasets/44cdf2570d8545dd9c9868e2a2f570c8_27)_
+Data can be found on [DC OpenData site](http://opendata.dc.gov/datasets/44cdf2570d8545dd9c9868e2a2f570c8_27)
 
 ## Existing data?  Partners? 
 
