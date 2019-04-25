@@ -1,6 +1,6 @@
 ## First Tasks
 
-_Match 2018 election data to existing shapefile_
+Match 2018 election data to existing shapefile
 
 ## Significance
 
@@ -12,7 +12,7 @@ _Is there a statewide office that should have the data?  Are we more likely to h
 
 ## Existing data?  Partners? 
 
-_FEST has prepared [this shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/XH61M3&version=3.0) with 2016 election results merged_
+FEST has prepared [this shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/XH61M3&version=3.0) with 2016 election results merged
 
 ## Voter Roll
 
