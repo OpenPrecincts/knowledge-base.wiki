@@ -1,7 +1,8 @@
 ## First Tasks
 
-* Collect Precinct Information
-* Collect Voter Roll
+Match 2016 election results to 2016 shapefile <br/>
+Collect Voter Roll and update 2016 shapefile to 2018 <br/>
+Match 2018 and historical election results
 
 ## Significance
 
@@ -9,12 +10,10 @@ Low risk, under current analysis and due to existing, unique redistricting proce
 
 ## Who do we need to contact?
 
-shapefiles available via https://geodata.iowa.gov and/or https://data.iowa.gov
-
+_Is there a statewide office that should have the data?  Are we more likely to have to fall back to counties?  (Please refrain from listing specific contact details here as we'll track those on <https://OpenPrecincts.org>)_
 
 ## Existing data?  Partners? 
-
-Unknown
+State has [2016 shapefile](https://sos.iowa.gov/elections/maps/shapefiles.html) and [precinct level election results](https://sos.iowa.gov/elections/results/)
 
 ## Voter Roll
 
