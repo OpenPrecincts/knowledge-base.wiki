@@ -1,7 +1,6 @@
 ## First Tasks
 
-_What do we need to do first to get this state started?_
-
+Download and compile maps
 ## Significance
 
 _What do we know about the impacts of gerrymandering in this state, is it a high or low risk state?_
