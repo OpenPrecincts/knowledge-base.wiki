@@ -11,6 +11,7 @@ Low risk, under current analysis and due to existing, unique redistricting proce
 
 shapefiles available via https://geodata.iowa.gov and/or https://data.iowa.gov
 
+
 ## Existing data?  Partners? 
 
 Unknown
