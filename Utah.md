@@ -1,6 +1,6 @@
 ## First Tasks
 
-_Match 2018 elections to existing shapefile_
+Match 2018 elections to existing shapefile
 
 ## Significance
 
@@ -12,9 +12,9 @@ _Is there a statewide office that should have the data?  Are we more likely to h
 
 ## Existing data?  Partners? 
 
-_MGGG has prepared a [2016 shapefile](https://github.com/mggg-states/UT-shapefiles) with matched 2016 election data_
+MGGG has prepared a [2016 shapefile](https://github.com/mggg-states/UT-shapefiles) with matched 2016 election data
 
 ## Voter Roll
 
-_PGP has geocoded UT voter roll and is using it to match 2018 election results_
+PGP has geocoded UT voter roll and is using it to match 2018 election results
 
