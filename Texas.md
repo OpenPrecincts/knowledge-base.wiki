@@ -3,7 +3,7 @@
 ## First Tasks
 
 * Get the voter roll
-* Not sure what else — state provides a lot of data!
+* Update existing shapefile to include 2018 elections
 
 ## Significance
 
@@ -23,6 +23,7 @@ The only way that there may be mitigation on Republican's redistricting powers i
 * If we need data on local elections we may need to contact county clerks.
 
 ## Existing data?  Partners? 
+_[Texas redistricting](https://tlc.texas.gov/redist/data/data.html) site has 2010 VTD's, FEST has prepared [this shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/ACJLZZ&version=3.0) with 2016 elections matched, and MGGG has prepared [this one](https://github.com/mggg-states/TX-shapefiles)_
 
 From the Texas Legislative Council:
 * Shapefile for current congressional map: ftp://ftpgis1.tlc.state.tx.us/PlanC235/
