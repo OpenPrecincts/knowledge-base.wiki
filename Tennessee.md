@@ -1,6 +1,6 @@
 ## First Tasks
 
-_Update existing shapefile to 2018_
+Update existing shapefile to 2018
 
 ## Significance
 
@@ -11,8 +11,8 @@ _What do we know about the impacts of gerrymandering in this state, is it a high
 _Is there a statewide office that should have the data?  Are we more likely to have to fall back to counties?  (Please refrain from listing specific contact details here as we'll track those on <https://OpenPrecincts.org>)_
 
 ## Existing data?  Partners? 
-
-_FEST has prepared this [shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/VTMLWG&version=3.0) with 2016 election results merged in_
+The state has [precinct level election results](https://sos.tn.gov/products/elections/election-results) but no shapefile.
+FEST has prepared this [shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/VTMLWG&version=3.0) with 2016 election results merged in
 
 ## Voter Roll
 
