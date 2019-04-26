@@ -8,7 +8,7 @@ See what statewide data is available through MassGIS: https://www.mass.gov/orgs/
 
 _What do we know about the impacts of gerrymandering in this state, is it a high or low risk state?_
 
-In "Locating the representational baseline: Republicans in Massachusetts," Duchin et. al. show that it is impossible to draw districts in MA so that Republicans get proportional representation. https://arxiv.org/abs/1810.09051
+In "Locating the representational baseline: Republicans in Massachusetts," Duchin et. al. show that it is impossible to draw districts in MA so that Republicans are represented by the MA delegation. https://arxiv.org/abs/1810.09051
 
 ## Who do we need to contact?
 
