@@ -1,15 +1,18 @@
 
 ## First Tasks
 
-_What do we need to do first to get this state started?_
+See what statewide data is available through MassGIS: https://www.mass.gov/orgs/massgis-bureau-of-geographic-information
+
 
 ## Significance
 
 _What do we know about the impacts of gerrymandering in this state, is it a high or low risk state?_
 
+In "Locating the representational baseline: Republicans in Massachusetts," Duchin et. al. show that it is impossible to draw districts in MA so that Republicans get proportional representation. https://arxiv.org/abs/1810.09051
+
 ## Who do we need to contact?
 
-_Is there a statewide office that should have the data?  Are we more likely to have to fall back to counties?  (Please refrain from listing specific contact details here as we'll track those on <https://OpenPrecincts.org>)_
+Massachusetts has several Regional Planning Agencies that provides GIS services to member communities--each has a GIS director that could be helpful.  A list of RPAs is here: https://www.mass.gov/service-details/gis-contacts
 
 ## Existing data?  Partners? 
 
