@@ -8,7 +8,7 @@ See what statewide data is available through [MassGIS](https://www.mass.gov/orgs
 
 _What do we know about the impacts of gerrymandering in this state, is it a high or low risk state?_
 
-[This paper](https://arxiv.org/abs/1810.09051) shows that it is impossible to draw districts in MA so that any Republican is elected to the US House of Representatives.
+[This paper](https://arxiv.org/abs/1810.09051) shows that it is impossible to draw districts in MA so that any Republican is elected to the US House of Representatives, so it is a very low risk state.
 
 ## Who do we need to contact?
 
