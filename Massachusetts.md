@@ -12,7 +12,7 @@ In "Locating the representational baseline: Republicans in Massachusetts," Duchi
 
 ## Who do we need to contact?
 
-Massachusetts has several Regional Planning Agencies that provides GIS services to member communities--each has a GIS director that could be helpful.  A list of RPAs is here: https://www.mass.gov/service-details/gis-contacts
+Massachusetts has several Regional Planning Agencies that provides GIS services to member communities.  Each has a GIS director that could be helpful.  A list of RPAs is here: https://www.mass.gov/service-details/gis-contacts
 
 ## Existing data?  Partners? 
 
