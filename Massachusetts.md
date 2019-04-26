@@ -8,7 +8,7 @@ See what statewide data is available through [MassGIS](https://www.mass.gov/orgs
 
 _What do we know about the impacts of gerrymandering in this state, is it a high or low risk state?_
 
-[This paper](https://arxiv.org/abs/1810.09051) shows that it is impossible to draw districts in MA so that any Republican is elected.
+[This paper](https://arxiv.org/abs/1810.09051) shows that it is impossible to draw districts in MA so that any Republican is elected to the US House of Representatives.
 
 ## Who do we need to contact?
 
@@ -18,6 +18,9 @@ Massachusetts has several Regional Planning Agencies that provides GIS services 
 
 _Has someone else collected shapefiles for historical data?  Provide links to shapefiles/election results?_
 
+The Secretary of State provides historical election results [here](http://electionstats.state.ma.us/).
+
+The Metric Geometry and Gerrymandering Group has a [Massachusetts election data repository](https://github.com/gerrymandr/Massachusetts_underperformance).
 
 ## Voter Roll
 
