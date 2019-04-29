@@ -18,7 +18,7 @@ Massachusetts has several Regional Planning Agencies that provides GIS services 
 
 _Has someone else collected shapefiles for historical data?  Provide links to shapefiles/election results?_
 
-MassGIS has this shapefile of ward and precinct data available [here](https://docs.digital.mass.gov/dataset/massgis-data-wards-and-precincts?_ga=2.133900238.1701060814.1556287471-44494628.1556287471).
+MassGIS has this shapefile of current ward and precinct data available [here](https://docs.digital.mass.gov/dataset/massgis-data-wards-and-precincts?_ga=2.133900238.1701060814.1556287471-44494628.1556287471).
 
 The Secretary of State provides historical election results [here](http://electionstats.state.ma.us/).
 
