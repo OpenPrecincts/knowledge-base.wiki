@@ -13,6 +13,7 @@ SOS website or office
 ## Existing data?  Partners? 
 
 [Statewide precinct files](https://www.sos.wa.gov/elections/research/precinct-shapefiles.aspx)
+<br/>
 [Statewide precinct election results](https://github.com/openelections/openelections-data-wa/blob/master/2018/20181106__wa__general__precinct.csv)
 ## Voter Roll
 
