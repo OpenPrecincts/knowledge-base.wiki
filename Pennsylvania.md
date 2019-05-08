@@ -1,6 +1,6 @@
 ## First Tasks
 
-Finish comparing shapefile to geocoded voter roll to update to 2018. PGP is currently working on this. 
+Finish comparing shapefile to geocoded voter roll to update to 2018. PGP is currently working on this. Requires some GIS experience. 
 
 ## Significance
 
