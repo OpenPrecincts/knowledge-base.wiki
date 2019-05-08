@@ -2,6 +2,8 @@
 ## First Tasks
 
 Upload 2018 shapefile and match historical elections
+<br/>
+Make sure this shapefile matches with PDF?
 
 ## Significance
 
