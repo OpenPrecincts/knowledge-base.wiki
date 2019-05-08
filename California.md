@@ -12,7 +12,7 @@ Statewide organizations who have already been collecting this information.
 
 ## Existing data?  Partners? 
 
-LA Times has [this repo](https://github.com/datadesk/california-2016-election-precinct-maps) and Sacramento County has [this one](http://data-sacramentocounty.opendata.arcgis.com/datasets/consolidated-precincts-201811-general).
+LA Times has [this repo](https://github.com/datadesk/california-2016-election-precinct-maps) and Sacramento County has [this one](http://data-sacramentocounty.opendata.arcgis.com/datasets/48c6d3c68cc447a1890b9d998908b87e_0).
 <br/>
 FEST has prepared a [shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/TYC95V&version=3.0) with 2016 elections matched, but it is missing some geographies. 
 <br/> DataDesk has [repo here](https://github.com/datadesk/california-2016-election-precinct-maps)
