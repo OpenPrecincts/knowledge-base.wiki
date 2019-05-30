@@ -16,5 +16,5 @@ Oregon state produces 'Election Districts by Precinct' [shapefile](https://data.
 
 ## Voter Roll
 
-_Is there a link to get the voter registration database from the state?_
+The state has an SFTP server with voter registration and history data. Contact Nick Kramer at SOS office at Nicholas.KRAMER@oregon.gov for details.
 
