@@ -12,7 +12,7 @@ _Is there a statewide office that should have the data?  Are we more likely to h
 
 ## Existing data?  Partners? 
 
-The SOS produces [shapefiles](http://gis-michigan.opendata.arcgis.com/datasets/2018-voting-precincts) every even year and [election results](https://miboecfr.nictusa.com/cgi-bin/cfr/precinct_srch.cgi) every year. FEST has prepared [this shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/H2QBGH&version=3.0) for the 2016 election
+The SOS produces [shapefiles](http://gis-michigan.opendata.arcgis.com/datasets/2018-voting-precincts) every even year and [election results](https://miboecfr.nictusa.com/cgi-bin/cfr/precinct_srch.cgi) every year. FEST has prepared [this shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/H2QBGH&version=3.0) for the 2016 election. MEDSL produces 2018 unofficial [precinct level results](https://github.com/MEDSL/2018-elections-unoffical/blob/master/raw-returns/Michigan.xls).
 
 ## Voter Roll
 
