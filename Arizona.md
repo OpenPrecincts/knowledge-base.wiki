@@ -14,7 +14,7 @@ _Is there a statewide office that should have the data?  Are we more likely to h
 
 Election results can be found [here](https://azsos.gov/election/2018-primary-precinct-level-results-county)
 An unverified [2018 shapefile](https://github.com/nvkelso/election-geodata/tree/master/data/04-arizona/statewide/2018) exists in the NV Kelso repo. 
-VEST has a [shapefile with 2016 elections merged](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/XEVMIY&version=21.0).
+VEST has a [shapefile with 2016 elections merged](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/XEVMIY&version=21.0). Election results by county can be found [here](https://azsos.gov/precinct-level-results-county-2018-general-election).
 
 ## Voter Roll
 
