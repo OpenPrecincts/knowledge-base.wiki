@@ -16,13 +16,11 @@ Massachusetts has several Regional Planning Agencies that provides GIS services 
 
 ## Existing data?  Partners? 
 
-_Has someone else collected shapefiles for historical data?  Provide links to shapefiles/election results?_
-
 MassGIS has this shapefile of current ward and precinct data available [here](https://docs.digital.mass.gov/dataset/massgis-data-wards-and-precincts?_ga=2.133900238.1701060814.1556287471-44494628.1556287471).
 
 The Secretary of State provides historical election results [here](http://electionstats.state.ma.us/).
 
-The Metric Geometry and Gerrymandering Group has a [Massachusetts election data repository](https://github.com/gerrymandr/Massachusetts_underperformance).
+The Metric Geometry and Gerrymandering Group has a [Massachusetts election data repository](https://github.com/gerrymandr/Massachusetts_underperformance) and the Voting and Election Science Team has a [2016 shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/RIUFE0&version=21.0).
 
 ## Voter Roll
 
