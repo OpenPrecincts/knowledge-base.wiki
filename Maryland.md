@@ -12,7 +12,7 @@ _Is there a statewide office that should have the data?  Are we more likely to h
 
 ## Existing data?  Partners? 
 
-FEST has prepared a [shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/FPW2PW&version=3.0) with 2016 election results merged in
+FEST has prepared a [shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/FPW2PW&version=3.0) with 2016 election results merged in and MGGG has a [shapefile](https://github.com/mggg-states/MD-shapefiles) with 2012-2018 election results. 
 
 ## Voter Roll
 
