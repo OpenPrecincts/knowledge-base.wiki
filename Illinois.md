@@ -11,7 +11,7 @@ _Is there a statewide office that should have the data?  Are we more likely to h
 
 ## Existing data?  Partners? 
 
-State has [precinct maps](https://www.elections.il.gov/precinctmaps/)and [election results](https://www.elections.il.gov/ElectionResultsPrecinctLevel.aspx?ID=4MHBpi0g3LQ%3d) by county. 
+State has [precinct maps](https://www.elections.il.gov/precinctmaps/) and [election results](https://www.elections.il.gov/ElectionResultsPrecinctLevel.aspx?ID=4MHBpi0g3LQ%3d) by county. VEST has a [2016 shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/IJPOUH&version=21.0) and MGGG has a [Chicago file with local elections from 2015-2019](https://github.com/mggg-states/IL-shapefiles/tree/master/Chicago).
 
 ## Voter Roll
 
