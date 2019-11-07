@@ -1,6 +1,6 @@
 ## First Tasks
 
-_What do we need to do first to get this state started?_
+Compare/combine VEST and MGGG files.
 
 ## Significance
 
@@ -12,8 +12,9 @@ County Clerk and Recorder's office- Elections Division
 
 ## Existing data?  Partners? 
 
-NV Kelso has 2010 shapefile, but we probably need to collect from each of 64 counties. 
-Colorado Information Marketplace has 16/18 elections
+NV Kelso has 2010 shapefile, MGGG has a [2018 shapefile](https://github.com/mggg-states/CO-shapefiles) and VEST has a [2016 shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/EBUSFP&version=21.0).
+
+Colorado Information Marketplace has 16/18 elections.
 
 ## Voter Roll
 
