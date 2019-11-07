@@ -13,7 +13,7 @@ _Is there a statewide office that should have the data?  Are we more likely to h
 
 ## Existing data?  Partners? 
 
-The state provides a [map viewer](https://www.arcgis.com/home/item.html?id=7067631fb21b4fd0aea015a83bf7e98f) of the file, so it must exist somewhere. 
+The state provides a [map viewer](https://www.arcgis.com/home/item.html?id=7067631fb21b4fd0aea015a83bf7e98f) of the file. MGGG has a [2016/2018 shapefile](https://github.com/mggg-states/NM-shapefiles) and VEST has a [2016 shapefile](https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/NH5S2I/AFBLIA&version=21.0).
 
 ## Voter Roll
 
