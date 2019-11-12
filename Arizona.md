@@ -1,6 +1,6 @@
 ## First Tasks
 
-Verify VEST 2016 file and combine with 2018 election results.
+Combine 2018 election results with geography.
 
 ## Significance
 
