@@ -14,7 +14,7 @@ SOS website or office
 
 [Statewide precinct files](https://www.sos.wa.gov/elections/research/precinct-shapefiles.aspx)
 <br/>
-[Statewide precinct election results](https://github.com/openelections/openelections-data-wa/blob/master/2018/20181106__wa__general__precinct.csv)
+[Statewide precinct election results](https://www.sos.wa.gov/elections/research/election-results-and-voters-pamphlets.aspx)
 ## Voter Roll
 
 Can be ordered [here](https://www.sos.wa.gov/elections/vrdb/extract-requests.aspx)
